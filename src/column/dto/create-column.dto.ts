@@ -1,0 +1,11 @@
+import { IsInt, IsNotEmpty, IsString, MaxLength } from 'class-validator';
+
+export class CreateColumnDto {
+  @IsString()
+  @IsNotEmpty()
+  @MaxLength(100)
+  title!: string;
+
+  @IsInt()
+  boardId!: number;
+}
